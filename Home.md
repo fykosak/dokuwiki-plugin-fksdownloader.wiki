@@ -5,7 +5,7 @@ Helper plugin poskytující funkce pro stahování dat z FKS zdrojů:
   * XML výsledkovek (FKSDB),
   * XML exportů (FKSDB).
 
-Zároveň plugin poskytuje cacheování již stažených dat. Data jsou uložena v datovém adresáři ''meta/fksdownloader''.
+Zároveň plugin poskytuje cacheování již stažených dat. Data jsou uložena v datovém adresáři `meta/fksdownloader`.
 
 
 ## Nastavení
